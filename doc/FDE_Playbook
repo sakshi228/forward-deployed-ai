@@ -1,0 +1,17 @@
+# FDE playbook
+
+A checklist that grows with each build.
+
+## Before building
+- Who does this job today, and how long does it take them?
+- What does a wrong answer cost the client?
+- What data can leave the client, and what can't?
+
+## While building
+- Smallest version that works end to end first.
+- Keep a person in the loop for anything urgent, sensitive or irreversible.
+
+## Before handing over
+- One number in Metrics.
+- How to run it, in commands a non-engineer can copy.
+- What breaks, and who to call.
